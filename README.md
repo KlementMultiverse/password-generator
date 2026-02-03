@@ -13,7 +13,7 @@ A secure, command-line password generator built with Python.
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/password-generator.git
+git clone https://github.com/KlementMultiverse/password-generator.git
 cd password-generator
 ```
 
